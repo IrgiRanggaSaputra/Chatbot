@@ -1,0 +1,55 @@
+[
+  {
+    "question": "ganti oli",
+    "answer": "Ganti oli tersedia untuk semua jenis motor. Harga mulai dari Rp 45.000 – Rp 85.000."
+  },
+  {
+    "question": "Servis Rutin",
+    "answer": "Tune up lengkap mulai harga Rp 85.000. Termasuk pengecekan busi, throttle body, dan injektor."
+  },
+  {
+    "question": "alamat",
+    "answer": "Alamat Bengkel Uji Anugrah: Jl. Kopo (JEGAG)"
+  },
+  {
+    "question": "jam buka",
+    "answer": "Kami buka Senin–Sabtu pukul 08.00–17.00."
+  },
+  {
+    "question": "servis",
+    "answer": "Ada servis ringan, servis berat, ganti oli, tune up, dan perbaikan mesin."
+  },
+  {
+    "question": "kontak",
+    "answer": "Hubungi kami di nomor 0895600157209 untuk informasi lebih lanjut."
+  },
+  {
+    "question": "Bore Up",
+    "answer": "Harga bore up mulai dari rp. 800.000 tergantung spek motor."
+  },
+  {
+    "question": "Apakah perbaikan motor bisa ditunggu?",
+    "answer": "ya bisa ditunggu, atau ditinggalkan."
+  },
+  {
+    "question": "Apakah bengkel menyediakan layanan antar jemput motor?",
+    "answer": "Ya, kami menyediakan layanan antar jemput motor untuk kenyamanan pelanggan."
+  
+  },
+  {
+    "question": "Apakah ada layanan home service?",
+    "answer": "Ya, kami menyediakan layanan home service untuk perbaikan motor di lokasi pelanggan."
+  },
+  {
+    "question": "saya ini sedang berbicara dengan siapa?",
+    "answer": "Anda sedang berbicara dengan Asisten Virtual Bengkel Uji Anugrah, siap membantu Anda dengan informasi tentang layanan kami."
+  },
+  {
+    "question": "terima kasih atas informasinya",
+    "answer": "Sama-sama! Jika Anda memiliki pertanyaan lain, jangan ragu untuk bertanya."
+  },
+  {
+    "question": "apa tagline bengkel ini?",
+    "answer": "Kepuasan Anda, Prioritas Kami!"
+  }
+]
